@@ -1,2 +1,2 @@
-# C-financial-System
-This project is a system which helps people trading stocks 
+# VAR-Model
+This project is a passion project i wanted to make which will be a reduced VAR model in C++. 
