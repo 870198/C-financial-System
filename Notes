@@ -1,0 +1,16 @@
+varirance
+
+avg return - indivdual return
+
+= x then squared then summing it across all observations
+and dividing the sum by the number of observations
+
+
+
+
+1 Collect price data
+2 create return series
+3 estimate variance of return series
+4 take square root of variance to get volatility (standard devations)
+5 multiply volatility by 2.33 by position size to get estimate of 99 worst case loss
+
